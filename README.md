@@ -9,4 +9,4 @@ Independent founder and system architect behind **[Beliall Labs](https://beliall
 - **Product & UI/UX Architecture:** Full-cycle interface design, visual systems, and user-centric digital experiences.
 
 ---
-🌐 **Official Website:** [beliall-labs.com](https://belialllabs.com)
+🌐 **Official Website:** [belialllabs.com](https://belialllabs.com)
